@@ -2,9 +2,9 @@
 
 ## About Me
 
-I'm a Computer Science undergraduate at SVNIT Surat who enjoys building software and exploring different areas of technology.
+I'm Mehul, a Computer Science undergraduate at SVNIT Surat. I enjoy picking up unfamiliar technologies and figuring them out through projects.
 
-My projects have taken me from full-stack development and retrieval-augmented generation to quantitative finance. I like learning new concepts by building something with them.
+So far, I've built applications around productivity, recruitment automation and retrieval-augmented generation. Currently, I'm exploring how financial markets work by building a backtesting engine.
 
 ## Currently Building
 
@@ -16,46 +16,60 @@ Building a backtesting engine for Indian equities, including a historical market
 
 ### [Heirloom](https://github.com/mehul-khandelwal26/RAG_uncharted)
 
-**Winner — Uncharted 2026, NEXUS&nbsp;SVNIT** · Team&nbsp;Lead · [Live&nbsp;demo](https://heirloom-rjcw.onrender.com)
+🏆 **Winner — Uncharted 2026, NEXUS&nbsp;SVNIT** · Team&nbsp;Lead · [Live&nbsp;demo](https://heirloom-rjcw.onrender.com)
 
 A RAG-based application that preserves family memories and answers questions using original voice recordings, photographs and supporting evidence.
 
 ### [Team Recruitment](https://github.com/mehul-khandelwal26/Team_Recruitment)
 
-**Winner — Incursion, ACM SVNIT** · Solo&nbsp;Project · [Live&nbsp;demo](https://team-recruitment.vercel.app)
+🏆 **Winner — Incursion, ACM SVNIT** · Solo&nbsp;Project · [Live&nbsp;demo](https://team-recruitment.vercel.app)
 
 A configurable recruitment system that automates hackathon team shortlisting while explaining individual selection decisions.
 
 ### [NexusWeave](https://github.com/mehul-khandelwal26/NexusWeave)
 
-**Winner — Web Wonders 4.0**
+🏆 **Winner — Web Wonders 4.0**
 
 A productivity platform combining task management, project tracking, focus sessions and real-time team collaboration.
 
 ## Technologies
 
-<table>
-  <tr>
-    <th align="left">Languages</th>
-    <td><img src="assets/icons/cplusplus.svg" width="32" height="32" alt="C++" title="C++" align="center"> &nbsp; <img src="assets/icons/python.svg" width="32" height="32" alt="Python" title="Python" align="center"> &nbsp; <img src="assets/icons/javascript.svg" width="32" height="32" alt="JavaScript" title="JavaScript" align="center"> &nbsp; <img src="assets/icons/typescript.svg" width="32" height="32" alt="TypeScript" title="TypeScript" align="center"></td>
-  </tr>
-  <tr>
-    <th align="left">Frontend</th>
-    <td><img src="assets/icons/html5.svg" width="32" height="32" alt="HTML5" title="HTML5" align="center"> &nbsp; <img src="assets/icons/css3.svg" width="32" height="32" alt="CSS3" title="CSS3" align="center"> &nbsp; <img src="assets/icons/react.svg" width="32" height="32" alt="React" title="React" align="center"> &nbsp; <img src="assets/icons/tailwindcss.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS" align="center"></td>
-  </tr>
-  <tr>
-    <th align="left">Backend</th>
-    <td><img src="assets/icons/fastapi.svg" width="32" height="32" alt="FastAPI" title="FastAPI" align="center"> &nbsp; <img src="assets/icons/nodejs.svg" width="32" height="32" alt="Node.js" title="Node.js" align="center"> &nbsp; <img src="assets/icons/express.svg" width="32" height="32" alt="Express.js" title="Express.js" align="center"></td>
-  </tr>
-  <tr>
-    <th align="left">Databases</th>
-    <td><img src="assets/icons/mongodb.svg" width="32" height="32" alt="MongoDB" title="MongoDB" align="center"> &nbsp; <img src="assets/icons/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" align="center"></td>
-  </tr>
-  <tr>
-    <th align="left">Tools</th>
-    <td><img src="assets/icons/git.svg" width="32" height="32" alt="Git" title="Git" align="center"> &nbsp; <img src="assets/icons/github.svg" width="32" height="32" alt="GitHub" title="GitHub" align="center"> &nbsp; <img src="assets/icons/docker.svg" width="32" height="32" alt="Docker" title="Docker" align="center"> &nbsp; <img src="assets/icons/vitejs.svg" width="32" height="32" alt="Vite" title="Vite" align="center"></td>
-  </tr>
-</table>
+<p>
+  <strong>Languages</strong>&emsp;
+  <img src="assets/icons/cplusplus.svg" width="36" height="36" alt="C++" title="C++" align="middle">&emsp;
+  <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python" align="middle">&emsp;
+  <img src="assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript" align="middle">&emsp;
+  <img src="assets/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript" align="middle">
+</p>
+
+<p>
+  <strong>Frontend</strong>&emsp;&ensp;&thinsp;
+  <img src="assets/icons/html5.svg" width="36" height="36" alt="HTML5" title="HTML5" align="middle">&emsp;
+  <img src="assets/icons/css3.svg" width="36" height="36" alt="CSS3" title="CSS3" align="middle">&emsp;
+  <img src="assets/icons/react.svg" width="36" height="36" alt="React" title="React" align="middle">&emsp;
+  <img src="assets/icons/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" align="middle">
+</p>
+
+<p>
+  <strong>Backend</strong>&emsp;&emsp;
+  <img src="assets/icons/fastapi.svg" width="36" height="36" alt="FastAPI" title="FastAPI" align="middle">&emsp;
+  <img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js" align="middle">&emsp;
+  <img src="assets/icons/express.svg" width="36" height="36" alt="Express.js" title="Express.js" align="middle">
+</p>
+
+<p>
+  <strong>Databases</strong>&emsp;&thinsp;
+  <img src="assets/icons/mongodb.svg" width="36" height="36" alt="MongoDB" title="MongoDB" align="middle">&emsp;
+  <img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" align="middle">
+</p>
+
+<p>
+  <strong>Tools</strong>&emsp;&emsp;&emsp;&ensp;
+  <img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git" align="middle">&emsp;
+  <img src="assets/icons/github.svg" width="36" height="36" alt="GitHub" title="GitHub" align="middle">&emsp;
+  <img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker" align="middle">&emsp;
+  <img src="assets/icons/vitejs.svg" width="36" height="36" alt="Vite" title="Vite" align="middle">
+</p>
 
 ## Coding Profiles
 
