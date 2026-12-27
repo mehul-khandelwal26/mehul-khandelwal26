@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmonic Flow · Profile preview</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#0d1117;color:#f0f6fc;--line:#3d444d;--active:#212830;--accent:#58a6ff;font:14px/1.5 system-ui,sans-serif}
+body:has(#light:checked) {background:#fff;color:#1f2328;--line:#d1d9e0;--active:#f6f8fa;--accent:#0969da}
+main {margin:40px 16px;--size:896px;--pad:24px}
+nav,fieldset {display:flex;gap:4px}
+nav {justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:896px;margin:0 auto 28px}
+fieldset {padding:3px;margin:0;border:1px solid var(--line);border-radius:8px}
+label {cursor:pointer;padding:4px 10px;border-radius:5px}
+input {position:absolute;opacity:0}
+input:checked + label {background:var(--active);font-weight:600}
+input:focus-visible + label {outline:2px solid var(--accent)}
+article {width:var(--size);max-width:100%;margin:auto;border:1px solid var(--line);border-radius:6px;padding:var(--pad)}
+main:has(#small:checked) {--size:354px}
+main:has(#medium:checked) {--size:409px}
+main:has(#large:checked) {--size:459px}
+main:has(#desktop:not(:checked)) {--pad:16px}
+header {font:12px/18px Consolas,monospace;margin-bottom:16px}
+img {display:block;width:100%;height:auto}
+@media(max-width:600px) {
+  main {margin:18px 8px;--pad:10px}
+  label {padding:4px 6px}
+  nav {margin-bottom:16px}
+}
+</style>
+<main>
+<nav aria-label="Preview options">
+<fieldset aria-label="Banner width">
+<input id="desktop" type="radio" name="size" checked><label for="desktop">Desktop</label>
+<input id="small" type="radio" name="size"><label for="small">320px</label>
+<input id="medium" type="radio" name="size"><label for="medium">375px</label>
+<input id="large" type="radio" name="size"><label for="large">425px</label>
+</fieldset>
+<fieldset aria-label="Background">
+<input id="dark" type="radio" name="theme" checked><label for="dark">Dark</label>
+<input id="light" type="radio" name="theme"><label for="light">Light</label>
+</fieldset>
+</nav>
+<article>
+<header>mehul-khandelwal26 / <b>README</b>.md</header>
+<img src="../assets/hero.svg" alt="Mehul Khandelwal — CSE at SVNIT Surat · Class of 2029 · Python / C++">
+</article>
+</main>
+</html>
