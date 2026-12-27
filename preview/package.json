@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "github-markdown-css": "^5.9.0",
+    "marked": "^18.4.4"
+  },
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
