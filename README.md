@@ -73,12 +73,10 @@ A productivity platform combining task management, project tracking, focus sessi
 
 ## Coding Profiles
 
-<table>
-  <tr>
-    <td align="center"><a href="https://leetcode.com/u/mehul-khandelwal26/"><img src="assets/icons/leetcode.svg" width="28" height="28" alt="LeetCode" title="LeetCode" align="center"><br><sub>mehul-khandelwal26</sub></a></td>
-    <td align="center"><a href="https://codeforces.com/profile/mehul-khandelwal26"><img src="assets/icons/codeforces.svg" width="28" height="28" alt="Codeforces" title="Codeforces" align="center"><br><sub>mehul-khandelwal26</sub></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://leetcode.com/u/mehul-khandelwal26/"><img src="assets/icons/leetcode.svg" width="36" height="36" alt="Mehul's LeetCode profile" title="LeetCode"></a>&emsp;&emsp;
+  <a href="https://codeforces.com/profile/mehul-khandelwal26"><img src="assets/icons/codeforces.svg" width="36" height="36" alt="Mehul's Codeforces profile" title="Codeforces"></a>
+</p>
 
 ## Connect
 
